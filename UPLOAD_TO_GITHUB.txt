@@ -1,0 +1,9 @@
+КАК ЗАГРУЗИТЬ ПРОЕКТ БЕЗ УСТАНОВКИ ПРОГРАММ
+
+1. Открой https://github.com/new и создай репозиторий anti-planner.
+2. В репозитории нажми Add file → Upload files.
+3. Перетащи содержимое этой папки (именно файлы и папки api, public, vercel.json), а не ZIP-архив целиком.
+4. Нажми Commit changes.
+5. Открой https://vercel.com/new, войди через GitHub и импортируй репозиторий.
+6. В настройках Vercel добавь OPENAI_API_KEY и OPENAI_MODEL.
+7. Сделай Redeploy и открой адрес сайта.

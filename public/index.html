@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f2efe8">
+  <title>ANTI-PLANNER — меньше контроля, больше жизни</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <a class="wordmark" href="#"><span class="mark">a.</span> anti-planner</a>
+      <div class="top-meta"><span class="live-dot"></span><span id="connection">ПРОВЕРЯЕМ СВЯЗЬ</span></div>
+      <button class="reset-btn" id="resetBtn" title="Начать заново">СБРОСИТЬ ↗</button>
+    </header>
+
+    <main>
+      <section class="intro">
+        <div class="eyebrow"><span>01 / НЕ ИДЕАЛЬНЫЙ ДЕНЬ</span><span id="todayLabel"></span></div>
+        <h1>У тебя жизнь.<br><em>У нас — план.</em></h1>
+        <p class="intro-copy">Не нужно раскладывать мысли по полочкам.<br>Просто выгрузи всё, что происходит. Разберёмся.</p>
+      </section>
+
+      <section class="workspace">
+        <div class="conversation-panel">
+          <div class="panel-head">
+            <div><span class="section-index">A—01</span><h2>Расскажи, что происходит</h2></div>
+            <span class="quiet-label">МОЖНО ХАОТИЧНО</span>
+          </div>
+          <div class="chat-log" id="chatLog" aria-live="polite">
+            <div class="message assistant-message">
+              <div class="avatar">a.</div>
+              <div class="bubble">
+                <p>Привет. Я здесь, чтобы снять с тебя необходимость всё держать в голове.</p>
+                <p>Расскажи, что у тебя на этой неделе: дедлайны, встречи, бытовые дела, что откладываешь, чего хочется. Можно одним длинным сообщением — я сам отделю важное от шума.</p>
+                <span class="message-time">АНТИ-ПЛАНЕР / СЕЙЧАС</span>
+              </div>
+            </div>
+          </div>
+          <div class="composer">
+            <textarea id="messageInput" rows="3" placeholder="Например: завтра пара в 10, к пятнице сдать проект, ещё надо купить продукты. Очень устала и не хочу сегодня ничего сложного…" aria-label="Ваше сообщение"></textarea>
+            <div class="composer-foot">
+              <span>ENTER — отправить · SHIFT + ENTER — новая строка</span>
+              <button id="sendBtn" class="send-btn"><span>РАЗОБРАТЬСЯ</span><b>↗</b></button>
+            </div>
+          </div>
+          <div class="privacy-note">API-ключ хранится на сервере и не попадает в браузер.</div>
+        </div>
+
+        <aside class="plan-panel">
+          <div class="panel-head plan-heading">
+            <div><span class="section-index">A—02</span><h2>Твой план</h2></div>
+            <span class="plan-status" id="planStatus">ПОКА ПУСТО</span>
+          </div>
+          <div id="planContent" class="plan-content">
+            <div class="empty-plan">
+              <div class="empty-orbit"><span>✳</span></div>
+              <h3>Здесь будет<br><em>чуть больше ясности.</em></h3>
+              <p>Сначала расскажи, что у тебя происходит. Я не стану занимать каждую свободную минуту.</p>
+              <div class="empty-foot">ПЛАН ПОЯВИТСЯ ПОСЛЕ ПЕРВОГО СООБЩЕНИЯ</div>
+            </div>
+          </div>
+          <div class="plan-footer"><span>НЕ ПЛАН НА КАЖДУЮ МИНУТУ</span><span>ОБНОВЛЯЕТСЯ ВМЕСТЕ С ТОБОЙ</span></div>
+        </aside>
+      </section>
+
+      <section class="manifesto">
+        <span class="section-index">МАНИФЕСТ / 001</span>
+        <p>Хороший план — не тот, в котором всё успели.<br><em>А тот, в котором осталось место для жизни.</em></p>
+        <span class="manifesto-star">✳</span>
+      </section>
+    </main>
+    <footer><span>ANTI-PLANNER © 2026</span><span>LESS PRESSURE. MORE LIFE.</span><span>СДЕЛАНО ДЛЯ ЖИВЫХ ЛЮДЕЙ ↗</span></footer>
+  </div>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="/app.js"></script>
+</body>
+</html>
